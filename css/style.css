@@ -1896,6 +1896,207 @@ h1 em,h2 em {
     grid-template-columns:1fr 1fr
   }
 }
+
+/* Phone layout: use the full screen width for content and keep controls apart. */
+@media(max-width:700px) {
+  .hero-actions {
+    display:grid;
+    grid-template-columns:1fr;
+    gap:10px
+  }
+  .hero-actions .button {
+    width:100%;
+    min-height:50px
+  }
+  .hero-visual {
+    min-height:340px
+  }
+  .hero-photo-main {
+    left:4%;
+    right:4%;
+    top:2%;
+    width:92%;
+    height:96%;
+    border-width:6px
+  }
+  .hero-photo-small,.hero-stamp,.hero-scribble {
+    display:none
+  }
+  .hero-bottom {
+    min-height:0;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:flex-start;
+    gap:10px;
+    padding-block:14px;
+    font-size:10px;
+    line-height:1.5
+  }
+  .hero-bottom span {
+    flex-wrap:wrap;
+    gap:6px 9px
+  }
+  .hero-bottom i {
+    display:none
+  }
+  .quick-strip-inner {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    justify-content:stretch;
+    gap:8px;
+    padding:16px 0
+  }
+  .quick-strip-inner>span {
+    grid-column:1/-1;
+    text-align:left
+  }
+  .quick-strip-inner>a.range-jump {
+    min-height:42px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:8px;
+    border:1px solid var(--line);
+    background:rgba(255,253,248,.55);
+    font-size:12px
+  }
+  .quick-strip-inner>a.quick-strip-cta {
+    grid-column:1/-1;
+    min-height:44px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:2px 0 0;
+    padding:10px;
+    border:1px solid var(--green);
+    font-size:12px
+  }
+  .product-grid {
+    grid-template-columns:minmax(0,1fr);
+    gap:14px
+  }
+  .product-card {
+    display:grid;
+    grid-template-columns:minmax(112px,.72fr) minmax(0,1.28fr);
+    align-items:stretch
+  }
+  .product-card:hover {
+    transform:none
+  }
+  .product-photo {
+    min-height:220px;
+    height:100%;
+    aspect-ratio:auto
+  }
+  .product-copy {
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:center;
+    padding:17px 15px
+  }
+  .product-copy .eyebrow {
+    font-size:9px;
+    line-height:1.45;
+    letter-spacing:.045em
+  }
+  .product-copy h3 {
+    margin:9px 0 7px;
+    font-size:18px;
+    line-height:1.2
+  }
+  .product-copy p {
+    min-height:0;
+    margin-bottom:12px;
+    font-size:13px;
+    line-height:1.55
+  }
+  .product-copy .text-link {
+    gap:6px;
+    font-size:12px;
+    line-height:1.4
+  }
+  .section-heading h2,.trade-copy h2,.craft-copy h2,.coverage h2,.enquiry-copy h2,.faq-grid h2 {
+    font-size:clamp(36px,10vw,44px);
+    line-height:1.08
+  }
+  .range-note {
+    display:grid;
+    grid-template-columns:26px minmax(0,1fr);
+    align-items:start;
+    gap:10px 12px
+  }
+  .range-note p {
+    font-size:13px;
+    line-height:1.55
+  }
+  .range-note>a {
+    grid-column:2;
+    justify-self:start;
+    margin:0;
+    font-size:12px
+  }
+  .form-row {
+    grid-template-columns:minmax(0,1fr);
+    gap:0
+  }
+  .quote-form {
+    padding:22px 17px
+  }
+  .quote-form label {
+    margin-bottom:15px;
+    font-size:12px
+  }
+  .quote-form input,.quote-form select,.quote-form textarea {
+    min-height:48px;
+    padding:12px;
+    font-size:16px
+  }
+  .quote-form textarea {
+    min-height:110px
+  }
+  .contact-stack>a {
+    min-height:68px
+  }
+  .mobile-contact {
+    gap:8px;
+    padding:8px max(15px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom))
+  }
+  .mobile-contact a {
+    min-height:50px;
+    border-radius:4px;
+    font-size:13px
+  }
+  .footer-bottom {
+    padding-bottom:82px
+  }
+}
+
+@media(max-width:380px) {
+  .hero-visual {
+    min-height:300px
+  }
+  .product-card {
+    grid-template-columns:minmax(100px,.68fr) minmax(0,1.32fr)
+  }
+  .product-photo {
+    min-height:205px
+  }
+  .product-copy {
+    padding:14px 12px
+  }
+  .product-copy p {
+    font-size:12px
+  }
+  .product-copy .text-link {
+    font-size:11px
+  }
+  .form-head {
+    gap:10px;
+    letter-spacing:.08em
+  }
+}
 @media(max-width:380px) {
   .wrap {
     width:calc(100% - 30px)
