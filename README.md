@@ -1,62 +1,26 @@
-# 🚪 Deluxe Enterprises — Static Website
+# Deluxe Enterprises website
 
-Premium door manufacturer website built for GitHub Pages hosting.
+A responsive static website for Deluxe Enterprises in Rahata near Shirdi. The business sells single doors and wholesale quantities across laminated, Formica, wooden and custom designs.
 
-## 🚀 How to Host on GitHub Pages (Free!)
+## Pages and assets
 
-### Step 1 — Create GitHub Account
-Go to [github.com](https://github.com) and sign up for free.
+- `index.html` — main product, wholesale enquiry, location and contact page
+- `cities/` — legacy city pages kept out of search until each page has verified, useful local information
+- `css/style.css` — storefront design, responsive layouts and motion
+- `js/main.js` — mobile navigation, enquiry-to-WhatsApp handoff and page animations
+- `images/` — door designs and owner-provided showroom photographs
+- `robots.txt`, `sitemap.xml` — crawler access and page discovery
 
-### Step 2 — Create New Repository
-1. Click **+** → **New Repository**
-2. Name it: `deluxeenterprises.shop` (or any name)
-3. Set to **Public**
-4. Click **Create Repository**
+## Enquiry flow
 
-### Step 3 — Upload Files
-1. Click **uploading an existing file**
-2. Drag and drop ALL files from this folder
-3. Click **Commit changes**
+The quote form opens WhatsApp with the customer's details filled into a draft message for **+91 99220 84158**. The customer reviews and sends the message from WhatsApp. The form does not store or email submissions.
 
-### Step 4 — Enable GitHub Pages
-1. Go to repository **Settings**
-2. Scroll to **Pages**
-3. Source: **Deploy from branch**
-4. Branch: **main** → **/ (root)**
-5. Click **Save**
+Door prices start at ₹12,000; selected designs can cost ₹1,00,000 or more depending on quality and design. Transport and installation are available on request at additional charges. The team should confirm the current price and service charges for each order before it is placed.
 
-### Step 5 — Connect Your Domain
-1. In GitHub Pages settings → Custom domain → enter `deluxeenterprises.shop`
-2. In GoDaddy DNS → Add these records:
-```
-Type: A    Name: @    Value: 185.199.108.153
-Type: A    Name: @    Value: 185.199.109.153
-Type: A    Name: @    Value: 185.199.110.153
-Type: A    Name: @    Value: 185.199.111.153
-Type: CNAME Name: www Value: YOUR-USERNAME.github.io
-```
-3. Wait 30 minutes → Your site is live! ✅
+## Hosting
 
-### Step 6 — Setup FormSpree (Free Enquiry Form)
-1. Go to [formspree.io](https://formspree.io) → Sign up free
-2. Create new form → Copy the form ID
-3. Open `index.html` → Find `YOUR_FORM_ID` → Replace with your ID
-4. Push changes → Enquiry form will work!
+The site is a static HTML/CSS/JavaScript project and can be hosted from the repository root with GitHub Pages or another static host. Keep the custom-domain `CNAME` file in place when publishing to `deluxeenterprises.shop`.
 
-## 📞 Business Details
-- **Owner:** Aniket Dhanwate
-- **Phone:** 8329764135
-- **Location:** Rahata, Maharashtra 423107
+After publishing, verify the live site in Google Search Console and submit `https://deluxeenterprises.shop/sitemap.xml`. Keep the business's Google Business Profile details, hours, address, phone and photos accurate and consistent with this site.
 
-## ✅ Features Included
-- WhatsApp floating button
-- Click to Call button
-- Product catalogue (4 categories)
-- Photo gallery with lightbox
-- Customer testimonials
-- Enquiry form (FormSpree)
-- Google Maps
-- Mobile responsive
-- Dark premium theme
-- Counter animations
-- Smooth scroll
+Keep the business's Google Business Profile and website consistent. Confirm the exact service areas, hours, payment and warranty terms before publishing them. Add only authentic customer reviews and business photographs.
